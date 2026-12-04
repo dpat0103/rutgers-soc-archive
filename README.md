@@ -2,6 +2,8 @@
 
 A saved copy of the course data behind the Rutgers [Schedule of Classes](https://classes.rutgers.edu/soc/), kept in case Rutgers stops serving older terms.
 
+[RU Course Trends](https://github.com/dpat0103/ru-course-trends) is built from this archive.
+
 Every file is stored exactly as Rutgers sent it: gzip-compressed JSON from `https://classes.rutgers.edu/soc/api/courses.json`. One file per term and campus.
 
 ## What's here
